@@ -1,0 +1,4 @@
+FlowControl/build/
+FlowControl/dist/
+*.iconset/
+.DS_Store
